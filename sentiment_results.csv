@@ -1,0 +1,11 @@
+text,Sentiment
+I love this product!,Positive
+This is the worst experience ever.,Negative
+I am feeling okay today.,Positive
+What a fantastic movie!,Positive
+I hate waiting in long lines.,Negative
+"""The food was average, nothing special.""",Positive
+I am so happy and excited!,Positive
+This is terrible and disappointing.,Negative
+"It's fine, not great but not bad.",Positive
+Absolutely wonderful experience!,Positive
